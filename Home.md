@@ -1,6 +1,6 @@
 Welcome to the keyseer.nvim wiki!
 
-h2. Screenshots
+## Screenshots
 
 This is the main keyseer view.
 
